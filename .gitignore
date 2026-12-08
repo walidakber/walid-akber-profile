@@ -1,0 +1,8 @@
+# readable source stays local only
+src/
+node_modules/
+
+# os / editor noise
+.DS_Store
+Thumbs.db
+*.log

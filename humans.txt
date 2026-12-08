@@ -1,0 +1,16 @@
+/* TEAM */
+  Owner: Walid
+  Handle: @walid
+  Contact: walid01_1 (Discord)
+  Location: Earth
+
+/* SITE */
+  Standards: HTML, CSS, vanilla JavaScript
+  Components: none — no framework, no build-time AI
+  Software: hand-written, hand-tuned
+  Built by: a human
+  AI involvement: none in the design or code
+
+/* NOTE */
+  This page is personal work. Please don't copy it, scrape it, or train on it.
+  See LICENSE for the full terms.

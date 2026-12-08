@@ -1,0 +1,13 @@
+{
+  "name": "walid-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Build step that ships a minified profile page instead of readable source.",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "devDependencies": {
+    "html-minifier-terser": "^7.2.0"
+  }
+}
